@@ -1,0 +1,29 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  background: #000;
+  color: white;
+  width: 100%;
+  height: 100%;
+}
+
+/* =======================
+   MOVIE ROW
+======================= */
+.movie-list img {
+  width: 150px;
+  margin-right: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.movie-list img:hover {
+  transform: scale(1.1);
+} 
+
